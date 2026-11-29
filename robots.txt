@@ -1,2 +1,4 @@
-Sitemap: https://chombo.club/en/sitemap.xml
+User-agent: *
+Allow: /
+
 Sitemap: https://chombo.club/sitemap.xml

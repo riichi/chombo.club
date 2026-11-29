@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://www.getzola.org/" version="0.23.6">Zola</generator><link href="https://chombo.club/en/feed.xml" rel="self" type="application/atom+xml" /><link href="https://chombo.club/en/" rel="alternate" type="text/html" /><updated>2026-11-20T10:31:32+01:00</updated><id>https://chombo.club/feed.xml</id><title type="html">Kraków Chombo Club</title><subtitle>We are a group of players located in Kraków focused on playing and promoting Japanese (Rīchi) Mahjong.</subtitle><entry xml:lang="en"><title type="html">Hatsumi Taikai 2027</title><link href="https://chombo.club/en/tournaments/2026/10/29/hatsumi-taikai-2027/" rel="alternate" type="text/html" title="Hatsumi Taikai 2027" /><published>2026-10-29T20:00:00+01:00</published><updated>2026-10-29T20:00:00+01:00</updated><id>https://chombo.club/tournaments/2026/10/29/hatsumi-taikai-2027</id><content type="html" xml:base="https://chombo.club/tournaments/2026/10/29/hatsumi-taikai-2027/"><![CDATA[<p>We invite you to the fourth MERS tournament in Kraków!</p>
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://www.getzola.org/">Zola</generator><link href="https://chombo.club/en/feed.xml" rel="self" type="application/atom+xml" /><link href="https://chombo.club/en/" rel="alternate" type="text/html" /><updated>2026-11-29T21:00:15+01:00</updated><id>https://chombo.club/feed.xml</id><title type="html">Kraków Chombo Club</title><subtitle>We are a group of players located in Kraków focused on playing and promoting Japanese (Rīchi) Mahjong.</subtitle><entry xml:lang="en-GB"><title type="html">Hatsumi Taikai 2027</title><link href="https://chombo.club/en/tournaments/2026/10/29/hatsumi-taikai-2027/" rel="alternate" type="text/html" title="Hatsumi Taikai 2027" /><published>2026-10-29T20:00:00+01:00</published><updated>2026-10-29T20:00:00+01:00</updated><id>https://chombo.club/tournaments/2026/10/29/hatsumi-taikai-2027</id><content type="html" xml:base="https://chombo.club/tournaments/2026/10/29/hatsumi-taikai-2027/"><![CDATA[<p>We invite you to the fourth MERS tournament in Kraków!</p>
 <p><img src="/assets/images/2026-10-29-hatsumi-taikai-2027.png" alt="Hatsumi Taikai 2027" /></p>
 <h2 id="about-the-tournament">About the tournament</h2>
 <ul>
@@ -23,14 +23,12 @@
 </ul>
 <p><strong>ERMC wild card:</strong> the highest-placed PLM member with membership fees paid for 2026 and 2027
 who has not yet qualified at the time of the tournament will receive a wild card for ERMC.</p>
-<p>Scores will be tracked using the mobile application <a href="https://mahjongtracker.com/">Mahjong Tracker</a> – players are advised to familiarize themselves with the app before the tournament.</p>
+<p>Scores will be tracked using the mobile application <a href="https://mahjongtracker.com/">Mahjong Tracker</a> – players are advised to familiarise themselves with the app before the tournament.</p>
 <h2 id="agenda">Agenda</h2>
 <p>Provisional schedule — times may still change slightly.</p>
 <table class="tournament-agenda">
-<thead>
-  <tr><th colspan="2">Saturday, 20 February</th></tr>
-</thead>
 <tbody>
+  <tr><th colspan="2" scope="colgroup">Saturday, 20 February</th></tr>
   <tr>
     <td>09:00-09:45</td>
     <td>Registration</td>
@@ -60,10 +58,8 @@ who has not yet qualified at the time of the tournament will receive a wild card
     <td>Hanchan IV</td>
   </tr>
 </tbody>
-<thead>
-  <tr><th colspan="2">Sunday, 21 February</th></tr>
-</thead>
 <tbody>
+  <tr><th colspan="2" scope="colgroup">Sunday, 21 February</th></tr>
   <tr>
     <td>09:00-10:30</td>
     <td>Hanchan V</td>
@@ -108,17 +104,17 @@ application) — we will contact them directly.</p>
 <li>If the tournament is cancelled by the organisers, all entry fees will be refunded in full.</li>
 </ul>
 <h2 id="players">Players</h2>
-<iframe class="wide-iframe" src="https://docs.google.com/spreadsheets/d/e/2PACX-1vTdxfSRbtexPrWTZDJHDEPkhvz5reGeW-GglD_JMuo_DnpyIV5i_8bhOtkLLdoBe49QP6SShxZwVWO2/pubhtml?gid=1911360483&single=true&widget=false&headers=false&chrome=false" height="1000" frameborder="0"></iframe>
-]]></content><author><name></name></author><category term="tournaments" /><summary type="html"><![CDATA[We invite you to the fourth MERS tournament in Kraków!]]></summary></entry><entry xml:lang="en"><title type="html">A Brief History of Japanese Mahjong</title><link href="https://chombo.club/en/blog/2026/08/02/a-brief-history-of-japanese-mahjong/" rel="alternate" type="text/html" title="A Brief History of Japanese Mahjong" /><published>2026-08-02T12:00:00+02:00</published><updated>2026-08-02T12:00:00+02:00</updated><id>https://chombo.club/blog/2026/08/02/a-brief-history-of-japanese-mahjong</id><content type="html" xml:base="https://chombo.club/blog/2026/08/02/a-brief-history-of-japanese-mahjong/"><![CDATA[<p>Mahjong does not have as long a history as one might assume, but its history is undoubtedly complex and extensive, especially since the game spread independently across many regions of Asia and later to the rest of the world. Without delving into the origins of the game in China, let us move directly to Japan. More specifically, let us go back to the 1920s.</p>
+<iframe class="wide-iframe" title="Player list" loading="lazy" src="https://docs.google.com/spreadsheets/d/e/2PACX-1vTdxfSRbtexPrWTZDJHDEPkhvz5reGeW-GglD_JMuo_DnpyIV5i_8bhOtkLLdoBe49QP6SShxZwVWO2/pubhtml?gid=1911360483&single=true&widget=false&headers=false&chrome=false" height="1000"></iframe>
+]]></content><author><name>Kraków Chombo Club</name></author><category term="tournaments" /><summary type="html"><![CDATA[We invite you to the fourth MERS tournament in Kraków!]]></summary></entry><entry xml:lang="en-GB"><title type="html">A Brief History of Japanese Mahjong</title><link href="https://chombo.club/en/blog/2026/08/02/a-brief-history-of-japanese-mahjong/" rel="alternate" type="text/html" title="A Brief History of Japanese Mahjong" /><published>2026-08-02T12:00:00+02:00</published><updated>2026-08-02T12:00:00+02:00</updated><id>https://chombo.club/blog/2026/08/02/a-brief-history-of-japanese-mahjong</id><content type="html" xml:base="https://chombo.club/blog/2026/08/02/a-brief-history-of-japanese-mahjong/"><![CDATA[<p>Mahjong does not have as long a history as one might assume, but its history is undoubtedly complex and extensive, especially since the game spread independently across many regions of Asia and later to the rest of the world. Without delving into the origins of the game in China, let us move directly to Japan. More specifically, let us go back to the 1920s.</p>
 <p>In 1929, the first organization dedicated to mahjong players in Japan was established. It was the Japan Mahjong Federation (日本麻雀連盟), and its first president was the renowned writer Kan Kikuchi. They played a variant known as Arushiiaru, or Classical Japanese Mahjong. The name Arushiiaru comes from the Chinese term for the number 22, as this was the minimum base point value a winning hand could have.</p>
 <p>This variant differed significantly from modern Japanese mahjong. First, a winning hand did not require a yaku (in other words, it did not need any han; hands worth 0 han were valid). A standard hand structure of four melds and one pair was sufficient (the exception being chiitoitsu, which was worth 0 han and 100 fu). Yaku did exist, but the list was much shorter than in modern mahjong, and their han values also differed. Dora did not exist, although there was already a dead wall. Riichi was not recognized, or at least not in the way it is today—a player could declare riichi only on the very first turn of the hand, similar to what is now known as double riichi. Furiten also existed, but it could be bypassed if the player explicitly declared it, allowing them to win by ron. A game consisted of four wind rounds with four hands each, running from East 1 through North 4.</p>
 <figure>
-<img src="/assets/images/2026-08-02-arushiaru-scoring-table.png" alt="Photo of a Japanese card with two scoring tables: values by han and fu, and payments for the dealer and the other players" />
+<img src="/assets/images/2026-08-02-arushiaru-scoring-table.png" alt="Photo of a Japanese card with two scoring tables: values by han and fu, and payments for the dealer and the other players">
 <figcaption>Arushiiaru scoring table.</figcaption>
 </figure>
 <p>Speaking of points, this is what the scoring table in Arushiiaru looked like. Originally, the final score depended solely on fu, which—as you can see—were not rounded up to the nearest ten, resulting in a much larger scoring table than the one used today. Han played only a secondary role: they were awarded exclusively for yaku and then converted into fu (typically, each han doubled the fu value). Based on whether the hand was won by tsumo or ron, whether the winner was the dealer (oya) or a non-dealer (ko), and the hand’s fu and han values, players would look up a base value in the table. This base value was then multiplied by the appropriate coefficients (which varied depending on who won and how the hand was won), and the result was rounded to the nearest ten to determine the final point value of the winning hand.</p>
 <figure>
-<img src="/assets/images/2026-08-02-base-point-calculation-en.png" alt="Ko ron: base × 4. Oya ron: base × 6. Oya tsumo: base × 2. Ko tsumo: base from each ko, base × 2 from oya." />
+<img src="/assets/images/2026-08-02-base-point-calculation-en.png" alt="Ko ron: base × 4. Oya ron: base × 6. Oya tsumo: base × 2. Ko tsumo: base from each ko, base × 2 from oya.">
 <figcaption>Table for counting points from the base</figcaption>
 </figure>
 <p>Overall, the flow of points was much lower than in modern mahjong, with point sticks carrying only one-tenth of their present-day value. Each player began the game with 2,000 points, and the highest possible payout was mangan.</p>
@@ -126,7 +122,7 @@ application) — we will contact them directly.</p>
 <p>A mangan could be achieved by accumulating multiple yaku, in which case it was called kazumangan (数満貫), or kazoemangan (数え満貫). However, if a single exceptionally difficult or rare yaku was sufficient to reach mangan on its own, it was known as yakumangan (役満貫). This is the origin of the modern term yakuman—a mangan attained through a single yaku. Consequently, in its original sense, a yakumangan and an ordinary mangan were worth exactly the same number of points.</p>
 <p>The variant described above was the most widespread during that period. However, as is often the case with social games, each table ultimately played by its own house rules. Over time, the practice known as tochū riichi (途中リーチ)—declaring riichi at any point during the hand rather than only on the opening turn—began to gain popularity. The Japan Mahjong Federation, however, did not recognize tochū riichi as a legitimate rule.</p>
 <figure>
-<img src="/assets/images/2026-08-02-amano-daizou.png" alt="Black-and-white photo of Amano Daizou at a mahjong table, next to a handwritten inscription with his signature" />
+<img src="/assets/images/2026-08-02-amano-daizou.png" alt="Black-and-white photo of Amano Daizou at a mahjong table, next to a handwritten inscription with his signature">
 <figcaption>Amano Daizou</figcaption>
 </figure>
 <p>One of the federation’s members, Amano Daizou (天野大三), decided to create his own set of mahjong rules, which did not entirely agree with those promoted by his organization. Between november 11 and december 5, 1952, he published in the newspaper Houchi Shinbun (報知新聞) the rules for a game heavily based on tochuu riichi — a system he simply called riichi.</p>
@@ -157,7 +153,7 @@ application) — we will contact them directly.</p>
 <hr />
 <p>Author: <em>Yuria</em><br />
 Warmian-Masurian Mahjong Club „Hassouhatsu”</p>
-]]></content><author><name></name></author><category term="blog" /><summary type="html"><![CDATA[Mahjong does not have as long a history as one might assume, but its history is undoubtedly complex and extensive, especially since the game spread independently across many regions of Asia and later to the rest of the world. Without delving into the origins of the game in China, let us move directly to Japan. More specifically, let us go back to the 1920s.]]></summary></entry><entry xml:lang="en"><title type="html">USMA Cup: Kraków Riichi Open 2026</title><link href="https://chombo.club/en/tournaments/2026/06/25/krakow-riichi-open-2026/" rel="alternate" type="text/html" title="USMA Cup: Kraków Riichi Open 2026" /><published>2026-06-25T12:00:00+02:00</published><updated>2026-06-25T12:00:00+02:00</updated><id>https://chombo.club/tournaments/2026/06/25/krakow-riichi-open-2026</id><content type="html" xml:base="https://chombo.club/tournaments/2026/06/25/krakow-riichi-open-2026/"><![CDATA[<p>We invite you to a Riichi Mahjong tournament organized in cooperation with the Upper Silesian Mahjong Association as part of the USMA Cup series!</p>
+]]></content><author><name>Kraków Chombo Club</name></author><category term="blog" /><summary type="html"><![CDATA[Mahjong does not have as long a history as one might assume, but its history is undoubtedly complex and extensive, especially since the game spread independently across many regions of Asia and later to the rest of the world. Without delving into the origins of the game in China, let us move directly to Japan. More specifically, let us go back to the 1920s.]]></summary></entry><entry xml:lang="en-GB"><title type="html">USMA Cup: Kraków Riichi Open 2026</title><link href="https://chombo.club/en/tournaments/2026/06/25/krakow-riichi-open-2026/" rel="alternate" type="text/html" title="USMA Cup: Kraków Riichi Open 2026" /><published>2026-06-25T12:00:00+02:00</published><updated>2026-06-25T12:00:00+02:00</updated><id>https://chombo.club/tournaments/2026/06/25/krakow-riichi-open-2026</id><content type="html" xml:base="https://chombo.club/tournaments/2026/06/25/krakow-riichi-open-2026/"><![CDATA[<p>We invite you to a Riichi Mahjong tournament organised in cooperation with the Upper Silesian Mahjong Association as part of the USMA Cup series!</p>
 <p><img src="/assets/images/2026-06-25-krakow-riichi-open-2026.png" alt="USMA Cup: Kraków Riichi Open 2026" /></p>
 <h2 id="about">About</h2>
 <ul>
@@ -244,7 +240,7 @@ Poland
 </table>
 <h2 id="getting-there">Getting There</h2>
 <p><a href="/assets/images/mers-2026-map.png">
-  <img style="float: right; width: 400px; max-width: 100%;" src="/assets/images/mers-2026-map.png" alt="Getting there map" />
+  <img style="float: right; width: 400px; max-width: 100%;" src="/assets/images/mers-2026-map.png" alt="Getting there map">
 </a></p>
 <p>We recommend getting to the venue by tram or bus —
 the nearest stop is <strong>Zabłocie</strong>, example connections from the Main Railway Station:</p>
@@ -254,15 +250,15 @@ the nearest stop is <strong>Zabłocie</strong>, example connections from the Mai
 </ul>
 <p>The building is right next to the stop — just cross the zebra crossing.</p>
 <p>Directions to the venue from public transport stops:</p>
-<iframe src="https://www.google.com/maps/d/embed?mid=1euDmkmhMzzUMK9ac-u45MBl38cXbF6E&ehbc=2E312F&noprof=1" style="width: 100%; height: 480px;"></iframe>
+<iframe title="Directions map" loading="lazy" src="https://www.google.com/maps/d/embed?mid=1euDmkmhMzzUMK9ac-u45MBl38cXbF6E&ehbc=2E312F&noprof=1" style="width: 100%; height: 480px;"></iframe>
 <p>Detailed directions are available at
 <a href="https://krakow.jakdojade.pl">https://krakow.jakdojade.pl</a> or <a href="https://maps.google.com">https://maps.google.com</a>.</p>
 <h2 id="registration">Registration</h2>
 <p><strong><a href="https://forms.gle/kEwprx2xghdxy1D28">Register here</a></strong></p>
 <p><strong>NOTE:</strong> Registration closes July 18 — this is the final day to submit a valid registration.</p>
 <h2 id="players">Players</h2>
-<iframe class="wide-iframe" src="https://docs.google.com/spreadsheets/d/e/2PACX-1vSh4v8ajQCCjE8GWnx8y2OW9xgJcGbHOTVobnurHqFkThBl0TkS9Pui8a1VA1O484RYYD3aZR00O-PF/pubhtml?gid=2055601887&amp;single=true&amp;widget=false&amp;headers=false&chrome=false" height="1000" frameborder="0"></iframe>
-]]></content><author><name></name></author><category term="tournaments" /><summary type="html"><![CDATA[We invite you to a Riichi Mahjong tournament organized in cooperation with the Upper Silesian Mahjong Association as part of the USMA Cup series!]]></summary></entry><entry xml:lang="en"><title type="html">I played at 4* no-rate mahjong parlors in Japan, here are my thoughts.</title><link href="https://chombo.club/en/blog/2026/04/15/Mahjong-parlors-in-japan-a-blog-post/" rel="alternate" type="text/html" title="I played at 4* no-rate mahjong parlors in Japan, here are my thoughts." /><published>2026-04-15T12:00:00+02:00</published><updated>2026-04-15T12:00:00+02:00</updated><id>https://chombo.club/blog/2026/04/15/Mahjong-parlors-in-japan-a-blog-post</id><content type="html" xml:base="https://chombo.club/blog/2026/04/15/Mahjong-parlors-in-japan-a-blog-post/"><![CDATA[<p>During my two-week stay in Japan, I played at several mahjong parlors across Tokyo and Osaka. Below are my thoughts and experiences from visiting these different locations.</p>
+<iframe class="wide-iframe" title="Player list" loading="lazy" src="https://docs.google.com/spreadsheets/d/e/2PACX-1vSh4v8ajQCCjE8GWnx8y2OW9xgJcGbHOTVobnurHqFkThBl0TkS9Pui8a1VA1O484RYYD3aZR00O-PF/pubhtml?gid=2055601887&amp;single=true&amp;widget=false&amp;headers=false&chrome=false" height="1000"></iframe>
+]]></content><author><name>Kraków Chombo Club</name></author><category term="tournaments" /><summary type="html"><![CDATA[We invite you to a Riichi Mahjong tournament organised in cooperation with the Upper Silesian Mahjong Association as part of the USMA Cup series!]]></summary></entry><entry xml:lang="en-GB"><title type="html">I played at 4* no-rate mahjong parlors in Japan, here are my thoughts.</title><link href="https://chombo.club/en/blog/2026/04/15/Mahjong-parlors-in-japan-a-blog-post/" rel="alternate" type="text/html" title="I played at 4* no-rate mahjong parlors in Japan, here are my thoughts." /><published>2026-04-15T12:00:00+02:00</published><updated>2026-04-15T12:00:00+02:00</updated><id>https://chombo.club/blog/2026/04/15/Mahjong-parlors-in-japan-a-blog-post</id><content type="html" xml:base="https://chombo.club/blog/2026/04/15/Mahjong-parlors-in-japan-a-blog-post/"><![CDATA[<p>During my two-week stay in Japan, I played at several mahjong parlors across Tokyo and Osaka. Below are my thoughts and experiences from visiting these different locations.</p>
 <h2 id="bellbird-shinbashi">Bellbird Shinbashi</h2>
 <p><strong>Location:</strong> Shinbashi, Tokyo</p>
 <p>This is one of the most popular parlors for Westerners. They play M-League rules, and the staff are very friendly. Beginners are warmly welcomed. The official pricing for no-rate play is <strong>600 JPY per game</strong>, though for some reason I felt like I ended up paying more than that. Soft drinks are included in the price.</p>
@@ -303,14 +299,14 @@ the nearest stop is <strong>Zabłocie</strong>, example connections from the Mai
 <p>If you are planning your own mahjong pilgrimage, your choice should depend on your experience level and what you want out of the session. I recommend <strong>Bellbird</strong> for beginners who want to play without much stress, as the environment is very welcoming to those still learning the ropes. If you are already experienced but still want a “no-rate”  option that feels more relaxed, <strong>ML Stadium</strong> is a great choice. For those seeking serious play with high-level opponents and a different group of players each round, <strong>JPML Dojo</strong> is the place to be. Finally, if you are in Osaka and want to play something different than usual <em>yonma</em>, although fun, <strong>2mame</strong> offers a fantastic introduction to Kansai <em>sanma</em>. I have also heard that <strong>Toyonaka Mahjong</strong> is another “no-rate” and gaijin-friendly parlor in Osaka, though I didn’t have the chance to visit it myself during this trip as it was closed on the day.</p>
 <hr />
 <p><em>Szymon Nowicz</em></p>
-]]></content><author><name></name></author><category term="blog" /><summary type="html"><![CDATA[During my two-week stay in Japan, I played at several mahjong parlors across Tokyo and Osaka. Below are my thoughts and experiences from visiting these different locations.]]></summary></entry><entry xml:lang="en"><title type="html">3884.13 PLN from the 1.5% tax – Thank you!</title><link href="https://chombo.club/en/other/2026/01/13/1-5-percent/" rel="alternate" type="text/html" title="3884.13 PLN from the 1.5% tax – Thank you!" /><published>2026-01-13T21:45:00+01:00</published><updated>2026-01-13T21:45:00+01:00</updated><id>https://chombo.club/other/2026/01/13/1-5-percent</id><content type="html" xml:base="https://chombo.club/other/2026/01/13/1-5-percent/"><![CDATA[<p>Thank you from the bottom of our hearts!</p>
+]]></content><author><name>Kraków Chombo Club</name></author><category term="blog" /><summary type="html"><![CDATA[During my two-week stay in Japan, I played at several mahjong parlors across Tokyo and Osaka. Below are my thoughts and experiences from visiting these different locations.]]></summary></entry><entry xml:lang="en-GB"><title type="html">3884.13 PLN from the 1.5% tax – Thank you!</title><link href="https://chombo.club/en/other/2026/01/13/1-5-percent/" rel="alternate" type="text/html" title="3884.13 PLN from the 1.5% tax – Thank you!" /><published>2026-01-13T21:45:00+01:00</published><updated>2026-01-13T21:45:00+01:00</updated><id>https://chombo.club/other/2026/01/13/1-5-percent</id><content type="html" xml:base="https://chombo.club/other/2026/01/13/1-5-percent/"><![CDATA[<p>Thank you from the bottom of our hearts!</p>
 <p>Thanks to your support and the allocation of 1.5% of your tax to our Association, we managed to collect <strong>3884.13 PLN</strong> – this is a huge help for us and a real motivation for further action!</p>
 <p>The collected funds allow us to cover rent costs, invest in gaming equipment (including an automatic mahjong table in the future), and take care of other elements that make our meetings at the headquarters even more comfortable and enjoyable.</p>
 <p>The next PIT settlement period is approaching, so we encourage you to support our association again by donating 1.5%. It is a simple gesture that really makes a difference and will allow us to plan future activities.</p>
 <p>Thank you for being with us and supporting what we do.
 Together we can achieve even more!</p>
 <p><img src="/assets/images/2026-01-13-1-5-percent-en.png" alt="Thank you for support" /></p>
-]]></content><author><name></name></author><category term="other" /><summary type="html"><![CDATA[Thank you from the bottom of our hearts!]]></summary></entry><entry xml:lang="en"><title type="html">Hatsumi Taikai 2026</title><link href="https://chombo.club/en/tournaments/2025/12/15/hatsumi-taikai-2026/" rel="alternate" type="text/html" title="Hatsumi Taikai 2026" /><published>2025-12-15T19:00:00+01:00</published><updated>2026-01-17T11:00:00+01:00</updated><id>https://chombo.club/tournaments/2025/12/15/hatsumi-taikai-2026</id><content type="html" xml:base="https://chombo.club/tournaments/2025/12/15/hatsumi-taikai-2026/"><![CDATA[<p>We invite you to the third MERS tournament in Kraków!</p>
+]]></content><author><name>Kraków Chombo Club</name></author><category term="other" /><summary type="html"><![CDATA[Thank you from the bottom of our hearts!]]></summary></entry><entry xml:lang="en-GB"><title type="html">Hatsumi Taikai 2026</title><link href="https://chombo.club/en/tournaments/2025/12/15/hatsumi-taikai-2026/" rel="alternate" type="text/html" title="Hatsumi Taikai 2026" /><published>2025-12-15T19:00:00+01:00</published><updated>2026-01-17T11:00:00+01:00</updated><id>https://chombo.club/tournaments/2025/12/15/hatsumi-taikai-2026</id><content type="html" xml:base="https://chombo.club/tournaments/2025/12/15/hatsumi-taikai-2026/"><![CDATA[<p>We invite you to the third MERS tournament in Kraków!</p>
 <p><img src="/assets/images/2025-12-15-hatsumi-taikai-2026.png" alt="Hatsumi Taikai" /></p>
 <h2 id="about-the-tournament">About the tournament</h2>
 <ul>
@@ -359,13 +355,11 @@ Poland
 <li>Lunch: included in the entry fee</li>
 <li>Prizes: trophies for the first three places.</li>
 </ul>
-<p>Scores will be tracked using the mobile application <a href="https://mahjongtracker.com/">Mahjong Tracker</a> – players are advised to familiarize themselves with the app before the tournament.</p>
+<p>Scores will be tracked using the mobile application <a href="https://mahjongtracker.com/">Mahjong Tracker</a> – players are advised to familiarise themselves with the app before the tournament.</p>
 <h2 id="agenda">Agenda</h2>
 <table class="tournament-agenda">
-<thead>
-  <tr><th colspan="2">Saturday, 14 February</th></tr>
-</thead>
 <tbody>
+  <tr><th colspan="2" scope="colgroup">Saturday, 14 February</th></tr>
   <tr>
     <td>09:00-09:45</td>
     <td>Registration</td>
@@ -395,10 +389,8 @@ Poland
     <td>Hanchan IV</td>
   </tr>
 </tbody>
-<thead>
-  <tr><th colspan="2">Sunday, 15 February</th></tr>
-</thead>
 <tbody>
+  <tr><th colspan="2" scope="colgroup">Sunday, 15 February</th></tr>
   <tr>
     <td>09:00-10:30</td>
     <td>Hanchan V</td>
@@ -427,7 +419,7 @@ Poland
 </table>
 <h2 id="how-to-get-there">How to get there</h2>
 <p><a href="/assets/images/mers-2026-map.png">
-  <img style="float: right; width: 400px; max-width: 100%;" src="/assets/images/mers-2026-map.png" alt="Commute map" />
+  <img style="float: right; width: 400px; max-width: 100%;" src="/assets/images/mers-2026-map.png" alt="Commute map">
 </a></p>
 <p>Generally speaking, we recommend taking a tram. The nearest stop to the tournament venue is <strong>Zabłocie</strong>. Below are example tram connections from the <strong>Main Railway Station</strong>:</p>
 <ul>
@@ -437,7 +429,7 @@ Poland
 <p>After leaving the tram, the building is located right next to the stop — you only need to cross the road.
 There are many convenience stores in the area, and if larger shopping is needed, Galeria Kazimierz is located nearby, where there is a Carrefour store. (Please note that due to Polish law, the store will be closed on <strong>Sunday, 15 February</strong>. The convenience stores remain open.)</p>
 <p>Directions from public transport stops:</p>
-<iframe src="https://www.google.com/maps/d/embed?mid=1euDmkmhMzzUMK9ac-u45MBl38cXbF6E&ehbc=2E312F&noprof=1" style="width: 100%; height: 480px;"></iframe>
+<iframe title="Directions map" loading="lazy" src="https://www.google.com/maps/d/embed?mid=1euDmkmhMzzUMK9ac-u45MBl38cXbF6E&ehbc=2E312F&noprof=1" style="width: 100%; height: 480px;"></iframe>
 <p>Detailed directions can be found using
 <a href="https://krakow.jakdojade.pl">https://krakow.jakdojade.pl</a> or <a href="https://maps.google.com">https://maps.google.com</a>.</p>
 <h2 id="registration">Registration</h2>
@@ -445,8 +437,8 @@ There are many convenience stores in the area, and if larger shopping is needed,
 <p><strong><a href="https://forms.gle/6dxErS7b4yJgAu519">Tournament registration</a></strong></p>
 <p><strong>ATTENTION:</strong> Registration will be closed on January 31st — this is the last day to submit a valid application.</p>
 <h2 id="players">Players</h2>
-<iframe class="wide-iframe" src="https://docs.google.com/spreadsheets/d/e/2PACX-1vThaaBgtqFX2XF6Jzm_ngq-zLoXRqncVBVcx5ZZrlRgxJaGxx4AhPQfzyGeFEye6lHIXS6MRwy9UXNd/pubhtml?gid=495684573&single=true&widget=false&headers=false&chrome=false" height="1000" frameborder="0"></iframe>
-]]></content><author><name></name></author><category term="tournaments" /><summary type="html"><![CDATA[We invite you to the third MERS tournament in Kraków!]]></summary></entry><entry xml:lang="en"><title type="html">Kraków Saki Cards Taikai 2025</title><link href="https://chombo.club/en/tournaments/2025/05/17/cracow-saki-cards-taikai-2025/" rel="alternate" type="text/html" title="Kraków Saki Cards Taikai 2025" /><published>2025-05-17T16:00:00+02:00</published><updated>2025-05-17T16:00:00+02:00</updated><id>https://chombo.club/tournaments/2025/05/17/cracow-saki-cards-taikai-2025</id><content type="html" xml:base="https://chombo.club/tournaments/2025/05/17/cracow-saki-cards-taikai-2025/"><![CDATA[<p>We invite you to the second-ever Polish tournament using Saki Cards!</p>
+<iframe class="wide-iframe" title="Player list" loading="lazy" src="https://docs.google.com/spreadsheets/d/e/2PACX-1vThaaBgtqFX2XF6Jzm_ngq-zLoXRqncVBVcx5ZZrlRgxJaGxx4AhPQfzyGeFEye6lHIXS6MRwy9UXNd/pubhtml?gid=495684573&single=true&widget=false&headers=false&chrome=false" height="1000"></iframe>
+]]></content><author><name>Kraków Chombo Club</name></author><category term="tournaments" /><summary type="html"><![CDATA[We invite you to the third MERS tournament in Kraków!]]></summary></entry><entry xml:lang="en-GB"><title type="html">Kraków Saki Cards Taikai 2025</title><link href="https://chombo.club/en/tournaments/2025/05/17/cracow-saki-cards-taikai-2025/" rel="alternate" type="text/html" title="Kraków Saki Cards Taikai 2025" /><published>2025-05-17T16:00:00+02:00</published><updated>2025-05-17T16:00:00+02:00</updated><id>https://chombo.club/tournaments/2025/05/17/cracow-saki-cards-taikai-2025</id><content type="html" xml:base="https://chombo.club/tournaments/2025/05/17/cracow-saki-cards-taikai-2025/"><![CDATA[<p>We invite you to the second-ever Polish tournament using Saki Cards!</p>
 <p><img src="/assets/images/2025-07-26-saki-cards-taikai.png" alt="Kraków Saki Cards Taikai 2025" /></p>
 <h2 id="about">About</h2>
 <ul>
@@ -558,15 +550,15 @@ Each player chooses one card, then passes the remaining cards to the player on t
 <h2 id="registration">Registration</h2>
 <p><strong><a href="https://forms.gle/iW9FoEAnQ1fFFN5WA">Register here</a></strong></p>
 <p><strong>NOTE:</strong> Registration closes on July 5th — this is the final day to submit a valid registration.</p>
-]]></content><author><name></name></author><category term="tournaments" /><summary type="html"><![CDATA[We invite you to the second-ever Polish tournament using Saki Cards!]]></summary></entry><entry xml:lang="en"><title type="html">We’ve got a headquarters!</title><link href="https://chombo.club/en/other/2024/07/27/headquarters/" rel="alternate" type="text/html" title="We’ve got a headquarters!" /><published>2024-07-27T20:21:00+02:00</published><updated>2026-09-07T18:50:00+02:00</updated><id>https://chombo.club/other/2024/07/27/headquarters</id><content type="html" xml:base="https://chombo.club/other/2024/07/27/headquarters/"><![CDATA[<p>As some of you might already know, we’ve managed to secure our own place to play mahjong. Now it’s time to share some details regarding regular meetings that’ll be taking place there!</p>
-<p>We’ll be organizing two types of meetings — casual games and ranked games that’ll count towards the USMA ranking run by our Silesian friends.</p>
+]]></content><author><name>Kraków Chombo Club</name></author><category term="tournaments" /><summary type="html"><![CDATA[We invite you to the second-ever Polish tournament using Saki Cards!]]></summary></entry><entry xml:lang="en-GB"><title type="html">We’ve got a headquarters!</title><link href="https://chombo.club/en/other/2024/07/27/headquarters/" rel="alternate" type="text/html" title="We’ve got a headquarters!" /><published>2024-07-27T20:21:00+02:00</published><updated>2026-09-07T18:50:00+02:00</updated><id>https://chombo.club/other/2024/07/27/headquarters</id><content type="html" xml:base="https://chombo.club/other/2024/07/27/headquarters/"><![CDATA[<p>As some of you might already know, we’ve managed to secure our own place to play mahjong. Now it’s time to share some details regarding regular meetings that’ll be taking place there!</p>
+<p>We’ll be organising two types of meetings — casual games and ranked games that’ll count towards the USMA ranking run by our Silesian friends.</p>
 <p>Details:</p>
 <ul>
 <li>Address: <strong>ul. Studencka 6/8, 31-116 Kraków</strong></li>
 </ul>
 <p>Time:</p>
 <ul>
-<li><strong>Casual/Teaching games</strong> — <strong>Tuesdays at 18:00</strong> — everyone is welcome, especially beginners and those who would like to learn how to play mahjong. We’ll teach you everything! We’ll be creating events both <a href="https://discord.chombo.club/">on our Discord server</a> and also on <a href="https://fb.me/chombo.club">our Facebook Page</a> so that it’s easier for you to remember about the meetings. We’ll also let you know in case a particular meeting is canceled.</li>
+<li><strong>Casual/Teaching games</strong> — <strong>Tuesdays at 18:00</strong> — everyone is welcome, especially beginners and those who would like to learn how to play mahjong. We’ll teach you everything! We’ll be creating events both <a href="https://discord.chombo.club/">on our Discord server</a> and also on <a href="https://fb.me/chombo.club">our Facebook Page</a> so that it’s easier for you to remember about the meetings. We’ll also let you know in case a particular meeting is cancelled.</li>
 <li><strong>Ranked games</strong> — <strong>Thursdays at 17:00</strong> and <strong>Saturdays at 16:00</strong>. Anyone interested is welcome to visit <a href="https://discord.chombo.club/">our Discord server</a>.</li>
 </ul>
 <p>Lastly, if you would like to support our activities you can do it via bank transfer with following details:</p>
@@ -578,10 +570,10 @@ Each player chooses one card, then passes the remaining cards to the player on t
 </ul>
 <p>Thank you very kindly for the donations!</p>
 <p><img src="/assets/images/2024-07-27-headquarters.jpg" alt="Our headquarters" /></p>
-]]></content><author><name></name></author><category term="other" /><summary type="html"><![CDATA[As some of you might already know, we’ve managed to secure our own place to play mahjong. Now it’s time to share some details regarding regular meetings that’ll be taking place there!]]></summary></entry><entry xml:lang="en"><title type="html">Szymon Nowicz has become an EMA referee</title><link href="https://chombo.club/en/other/2023/11/15/new-referee-szymon-nowicz/" rel="alternate" type="text/html" title="Szymon Nowicz has become an EMA referee" /><published>2023-11-15T19:00:00+01:00</published><updated>2023-11-15T19:00:00+01:00</updated><id>https://chombo.club/other/2023/11/15/new-referee-szymon-nowicz</id><content type="html" xml:base="https://chombo.club/other/2023/11/15/new-referee-szymon-nowicz/"><![CDATA[<p>Just before the tournament in Poznań, on Friday 10 Nov 2023, an EMA seminar was held, during which Szymon Nowicz was qualified to judge competitions organised within the European Mahjong Association (it’s worth mentioning that Szymon obtained the highest score on the test!).</p>
+]]></content><author><name>Kraków Chombo Club</name></author><category term="other" /><summary type="html"><![CDATA[As some of you might already know, we’ve managed to secure our own place to play mahjong. Now it’s time to share some details regarding regular meetings that’ll be taking place there!]]></summary></entry><entry xml:lang="en-GB"><title type="html">Szymon Nowicz has become an EMA referee</title><link href="https://chombo.club/en/other/2023/11/15/new-referee-szymon-nowicz/" rel="alternate" type="text/html" title="Szymon Nowicz has become an EMA referee" /><published>2023-11-15T19:00:00+01:00</published><updated>2023-11-15T19:00:00+01:00</updated><id>https://chombo.club/other/2023/11/15/new-referee-szymon-nowicz</id><content type="html" xml:base="https://chombo.club/other/2023/11/15/new-referee-szymon-nowicz/"><![CDATA[<p>Just before the tournament in Poznań, on Friday 10 Nov 2023, an EMA seminar was held, during which Szymon Nowicz was qualified to judge competitions organised within the European Mahjong Association (it’s worth mentioning that Szymon obtained the highest score on the test!).</p>
 <p>Congratulations!</p>
 <p><img src="/assets/images/2023-11-15-szymon-nowicz.jpg" alt="Szymon Nowicz" /></p>
-]]></content><author><name></name></author><category term="other" /><summary type="html"><![CDATA[Just before the tournament in Poznań, on Friday 10 Nov 2023, an EMA seminar was held, during which Szymon Nowicz was qualified to judge competitions organised within the European Mahjong Association (it’s worth mentioning that Szymon obtained the highest score on the test!).]]></summary></entry><entry xml:lang="en"><title type="html">Hatsumi Taikai</title><link href="https://chombo.club/en/tournaments/2023/10/06/hatsumi-taikai/" rel="alternate" type="text/html" title="Hatsumi Taikai" /><published>2023-10-06T16:00:00+02:00</published><updated>2024-02-17T15:37:13+01:00</updated><id>https://chombo.club/tournaments/2023/10/06/hatsumi-taikai</id><content type="html" xml:base="https://chombo.club/tournaments/2023/10/06/hatsumi-taikai/"><![CDATA[<p>We invite you to the second MERS tournament in Kraków!</p>
+]]></content><author><name>Kraków Chombo Club</name></author><category term="other" /><summary type="html"><![CDATA[Just before the tournament in Poznań, on Friday 10 Nov 2023, an EMA seminar was held, during which Szymon Nowicz was qualified to judge competitions organised within the European Mahjong Association (it’s worth mentioning that Szymon obtained the highest score on the test!).]]></summary></entry><entry xml:lang="en-GB"><title type="html">Hatsumi Taikai</title><link href="https://chombo.club/en/tournaments/2023/10/06/hatsumi-taikai/" rel="alternate" type="text/html" title="Hatsumi Taikai" /><published>2023-10-06T16:00:00+02:00</published><updated>2024-02-17T15:37:13+01:00</updated><id>https://chombo.club/tournaments/2023/10/06/hatsumi-taikai</id><content type="html" xml:base="https://chombo.club/tournaments/2023/10/06/hatsumi-taikai/"><![CDATA[<p>We invite you to the second MERS tournament in Kraków!</p>
 <p><img src="/assets/images/2023-10-06-hatsumi-taikai.png" alt="Hatsumi Taikai" /></p>
 <h2 id="about">About</h2>
 <ul>
@@ -603,16 +595,14 @@ Each player chooses one card, then passes the remaining cards to the player on t
 <li>Lunch: included in the entry fee</li>
 <li>Prizes: trophies for the first three places, club merchandise for the first 10 places</li>
 </ul>
-<p>Scores will be tracked using <a href="https://mahjongtracker.com/">Mahjong Tracker</a> - players are advised to familiarize
+<p>Scores will be tracked using <a href="https://mahjongtracker.com/">Mahjong Tracker</a> - players are advised to familiarise
 themselves with the app before the tournament.</p>
 <p>With representants of <strong>8</strong> different EMA countries and a total number of <strong>84</strong> contestants, the current MERS tournament ranking is <strong>3.5</strong> (with 4.0 being the maximum).<br />
 <small>This statistic updates automatically. The details on how the weight is calculated can be found on <a href="http://mahjong-europe.org/ranking/Basicsranking.html">the EMA website</a>.</small></p>
 <h2 id="agenda">Agenda</h2>
 <table class="tournament-agenda">
-<thead>
-  <tr><th colspan="2">Saturday, 17 February</th></tr>
-</thead>
 <tbody>
+  <tr><th colspan="2" scope="colgroup">Saturday, 17 February</th></tr>
   <tr>
     <td>09:00-09:45</td>
     <td>Registration</td>
@@ -646,10 +636,8 @@ themselves with the app before the tournament.</p>
     <td>After-party — <a href="https://maps.app.goo.gl/rxV5KY1KKB24t9bVA">T.E.A. Time Brewpub</a></td>
   </tr>
 </tbody>
-<thead>
-  <tr><th colspan="2">Sunday, 18 February</th></tr>
-</thead>
 <tbody>
+  <tr><th colspan="2" scope="colgroup">Sunday, 18 February</th></tr>
   <tr>
     <td>09:00-10:30</td>
     <td>Hanchan V</td>
@@ -678,7 +666,7 @@ themselves with the app before the tournament.</p>
 </table>
 <h2 id="how-to-get-to-the-tournament">How to get to the tournament</h2>
 <p><a href="/assets/images/mers-2022-map.png">
-  <img style="float: right; width: 400px; max-width: 100%;" src="/assets/images/mers-2022-map.png" alt="Commute map"/>
+  <img style="float: right; width: 400px; max-width: 100%;" src="/assets/images/mers-2022-map.png" alt="Commute map">
 </a></p>
 <p>Generally speaking, we recommend taking a tram.
 Depending on your exact location, the connection can be direct, or may require
@@ -698,7 +686,7 @@ the <strong>Norymberska</strong> stop. There is a supermarket just next to the s
 (Please note that because of Polish laws, it will be closed on Sunday)</p>
 <p>The tournament venue also offers a free of charge parking space.</p>
 <p>Directions to the tournament site from public transport stops:</p>
-<iframe src="https://www.google.com/maps/d/embed?mid=18YtUK4g1d6xtpzogBGiCnxFl_bbd_LI&ehbc=2E312F&noprof=1" style="width: 100%; height: 480px;"></iframe>
+<iframe title="Directions map" loading="lazy" src="https://www.google.com/maps/d/embed?mid=18YtUK4g1d6xtpzogBGiCnxFl_bbd_LI&ehbc=2E312F&noprof=1" style="width: 100%; height: 480px;"></iframe>
 <p>In case you need more detailed instructions, you can use
 <a href="https://krakow.jakdojade.pl">https://krakow.jakdojade.pl</a> or <a href="https://maps.google.com">https://maps.google.com</a> — both
 offer free help in Polish and English.</p>
@@ -706,4 +694,4 @@ offer free help in Polish and English.</p>
 <p><strong>NOTE:</strong> Currently, the tournament is full — however, you can still sign up for the waiting list and participate in the tournament if any of the registered players drop out.</p>
 <p><strong><a href="https://forms.gle/Q9MxGdNQU1fJbf746">Register here</a></strong></p>
 <p><strong>ATTENTION:</strong> Registration will be closed on January 31st — it will be the last day to submit your application.</p>
-]]></content><author><name></name></author><category term="tournaments" /><summary type="html"><![CDATA[We invite you to the second MERS tournament in Kraków!]]></summary></entry></feed>
+]]></content><author><name>Kraków Chombo Club</name></author><category term="tournaments" /><summary type="html"><![CDATA[We invite you to the second MERS tournament in Kraków!]]></summary></entry></feed>

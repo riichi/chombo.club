@@ -1,72 +1,347 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<url>
+<loc>https://chombo.club/en/</loc>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://chombo.club/en/"/>
+<xhtml:link rel="alternate" hreflang="pl-PL" href="https://chombo.club/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://chombo.club/"/>
+</url>
+<url>
+<loc>https://chombo.club/en/other/2019/12/24/merry-christmas/</loc>
+<lastmod>2019-12-24T12:00:00+01:00</lastmod>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://chombo.club/en/other/2019/12/24/merry-christmas/"/>
+<xhtml:link rel="alternate" hreflang="pl-PL" href="https://chombo.club/other/2019/12/24/merry-christmas/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://chombo.club/other/2019/12/24/merry-christmas/"/>
+</url>
+<url>
+<loc>https://chombo.club/en/other/2020/01/20/new-referee-michal-herda/</loc>
+<lastmod>2020-01-20T23:15:05+01:00</lastmod>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://chombo.club/en/other/2020/01/20/new-referee-michal-herda/"/>
+<xhtml:link rel="alternate" hreflang="pl-PL" href="https://chombo.club/other/2020/01/20/new-referee-michal-herda/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://chombo.club/other/2020/01/20/new-referee-michal-herda/"/>
+</url>
+<url>
+<loc>https://chombo.club/en/other/2020/02/23/mahjong-retro-taikai/</loc>
+<lastmod>2020-02-23T20:17:42+01:00</lastmod>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://chombo.club/en/other/2020/02/23/mahjong-retro-taikai/"/>
+<xhtml:link rel="alternate" hreflang="pl-PL" href="https://chombo.club/other/2020/02/23/mahjong-retro-taikai/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://chombo.club/other/2020/02/23/mahjong-retro-taikai/"/>
+</url>
+<url>
+<loc>https://chombo.club/en/other/2020/09/05/mahjong-basics-01/</loc>
+<lastmod>2020-09-05T02:05:42+02:00</lastmod>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://chombo.club/en/other/2020/09/05/mahjong-basics-01/"/>
+<xhtml:link rel="alternate" hreflang="pl-PL" href="https://chombo.club/other/2020/09/05/mahjong-basics-01/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://chombo.club/other/2020/09/05/mahjong-basics-01/"/>
+</url>
+<url>
+<loc>https://chombo.club/en/other/2020/10/03/mahjong-basics-02/</loc>
+<lastmod>2020-10-03T14:30:42+02:00</lastmod>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://chombo.club/en/other/2020/10/03/mahjong-basics-02/"/>
+<xhtml:link rel="alternate" hreflang="pl-PL" href="https://chombo.club/other/2020/10/03/mahjong-basics-02/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://chombo.club/other/2020/10/03/mahjong-basics-02/"/>
+</url>
+<url>
+<loc>https://chombo.club/en/other/2020/11/05/mahjong-basics-03/</loc>
+<lastmod>2020-11-05T19:15:00+01:00</lastmod>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://chombo.club/en/other/2020/11/05/mahjong-basics-03/"/>
+<xhtml:link rel="alternate" hreflang="pl-PL" href="https://chombo.club/other/2020/11/05/mahjong-basics-03/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://chombo.club/other/2020/11/05/mahjong-basics-03/"/>
+</url>
+<url>
+<loc>https://chombo.club/en/other/2020/11/29/mahjong-basics-04/</loc>
+<lastmod>2020-11-29T21:30:00+01:00</lastmod>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://chombo.club/en/other/2020/11/29/mahjong-basics-04/"/>
+<xhtml:link rel="alternate" hreflang="pl-PL" href="https://chombo.club/other/2020/11/29/mahjong-basics-04/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://chombo.club/other/2020/11/29/mahjong-basics-04/"/>
+</url>
+<url>
+<loc>https://chombo.club/en/other/2021/06/15/review-e-go-white-tiles/</loc>
+<lastmod>2024-03-09T11:54:21+01:00</lastmod>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://chombo.club/en/other/2021/06/15/review-e-go-white-tiles/"/>
+<xhtml:link rel="alternate" hreflang="pl-PL" href="https://chombo.club/other/2021/06/15/review-e-go-white-tiles/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://chombo.club/other/2021/06/15/review-e-go-white-tiles/"/>
+</url>
+<url>
+<loc>https://chombo.club/en/other/2021/08/09/kcc-association/</loc>
+<lastmod>2021-08-09T23:00:00+02:00</lastmod>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://chombo.club/en/other/2021/08/09/kcc-association/"/>
+<xhtml:link rel="alternate" hreflang="pl-PL" href="https://chombo.club/other/2021/08/09/kcc-association/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://chombo.club/other/2021/08/09/kcc-association/"/>
+</url>
+<url>
+<loc>https://chombo.club/en/tournaments/2021/09/29/krakow-riichi-open/</loc>
+<lastmod>2021-09-29T18:00:00+02:00</lastmod>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://chombo.club/en/tournaments/2021/09/29/krakow-riichi-open/"/>
+<xhtml:link rel="alternate" hreflang="pl-PL" href="https://chombo.club/tournaments/2021/09/29/krakow-riichi-open/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://chombo.club/tournaments/2021/09/29/krakow-riichi-open/"/>
+</url>
+<url>
+<loc>https://chombo.club/en/tournaments/2022/02/15/instant-ramen-taikai/</loc>
+<lastmod>2022-02-15T14:00:00+01:00</lastmod>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://chombo.club/en/tournaments/2022/02/15/instant-ramen-taikai/"/>
+<xhtml:link rel="alternate" hreflang="pl-PL" href="https://chombo.club/tournaments/2022/02/15/instant-ramen-taikai/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://chombo.club/tournaments/2022/02/15/instant-ramen-taikai/"/>
+</url>
+<url>
+<loc>https://chombo.club/en/tournaments/2022/06/27/cracow-saki-cards-taikai/</loc>
+<lastmod>2022-06-27T21:00:00+02:00</lastmod>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://chombo.club/en/tournaments/2022/06/27/cracow-saki-cards-taikai/"/>
+<xhtml:link rel="alternate" hreflang="pl-PL" href="https://chombo.club/tournaments/2022/06/27/cracow-saki-cards-taikai/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://chombo.club/tournaments/2022/06/27/cracow-saki-cards-taikai/"/>
+</url>
+<url>
+<loc>https://chombo.club/en/tournaments/2022/07/09/krakow-mers-open/</loc>
+<lastmod>2022-10-08T21:37:00+02:00</lastmod>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://chombo.club/en/tournaments/2022/07/09/krakow-mers-open/"/>
+<xhtml:link rel="alternate" hreflang="pl-PL" href="https://chombo.club/tournaments/2022/07/09/krakow-mers-open/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://chombo.club/tournaments/2022/07/09/krakow-mers-open/"/>
+</url>
+<url>
+<loc>https://chombo.club/en/other/2023/05/20/new-referee-mateusz-mackowski/</loc>
+<lastmod>2023-05-20T17:00:00+02:00</lastmod>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://chombo.club/en/other/2023/05/20/new-referee-mateusz-mackowski/"/>
+<xhtml:link rel="alternate" hreflang="pl-PL" href="https://chombo.club/other/2023/05/20/new-referee-mateusz-mackowski/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://chombo.club/other/2023/05/20/new-referee-mateusz-mackowski/"/>
+</url>
+<url>
+<loc>https://chombo.club/en/tournaments/2023/10/06/hatsumi-taikai/</loc>
+<lastmod>2024-02-17T15:37:13+01:00</lastmod>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://chombo.club/en/tournaments/2023/10/06/hatsumi-taikai/"/>
+<xhtml:link rel="alternate" hreflang="pl-PL" href="https://chombo.club/tournaments/2023/10/06/hatsumi-taikai/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://chombo.club/tournaments/2023/10/06/hatsumi-taikai/"/>
+</url>
+<url>
+<loc>https://chombo.club/en/other/2023/11/15/new-referee-szymon-nowicz/</loc>
+<lastmod>2023-11-15T19:00:00+01:00</lastmod>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://chombo.club/en/other/2023/11/15/new-referee-szymon-nowicz/"/>
+<xhtml:link rel="alternate" hreflang="pl-PL" href="https://chombo.club/other/2023/11/15/new-referee-szymon-nowicz/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://chombo.club/other/2023/11/15/new-referee-szymon-nowicz/"/>
+</url>
+<url>
+<loc>https://chombo.club/en/other/2024/07/27/headquarters/</loc>
+<lastmod>2026-09-07T18:50:00+02:00</lastmod>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://chombo.club/en/other/2024/07/27/headquarters/"/>
+<xhtml:link rel="alternate" hreflang="pl-PL" href="https://chombo.club/other/2024/07/27/headquarters/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://chombo.club/other/2024/07/27/headquarters/"/>
+</url>
+<url>
+<loc>https://chombo.club/en/tournaments/2025/05/17/cracow-saki-cards-taikai-2025/</loc>
+<lastmod>2025-05-17T16:00:00+02:00</lastmod>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://chombo.club/en/tournaments/2025/05/17/cracow-saki-cards-taikai-2025/"/>
+<xhtml:link rel="alternate" hreflang="pl-PL" href="https://chombo.club/tournaments/2025/05/17/cracow-saki-cards-taikai-2025/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://chombo.club/tournaments/2025/05/17/cracow-saki-cards-taikai-2025/"/>
+</url>
+<url>
+<loc>https://chombo.club/en/tournaments/2025/12/15/hatsumi-taikai-2026/</loc>
+<lastmod>2026-01-17T11:00:00+01:00</lastmod>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://chombo.club/en/tournaments/2025/12/15/hatsumi-taikai-2026/"/>
+<xhtml:link rel="alternate" hreflang="pl-PL" href="https://chombo.club/tournaments/2025/12/15/hatsumi-taikai-2026/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://chombo.club/tournaments/2025/12/15/hatsumi-taikai-2026/"/>
+</url>
+<url>
+<loc>https://chombo.club/en/other/2026/01/13/1-5-percent/</loc>
+<lastmod>2026-01-13T21:45:00+01:00</lastmod>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://chombo.club/en/other/2026/01/13/1-5-percent/"/>
+<xhtml:link rel="alternate" hreflang="pl-PL" href="https://chombo.club/other/2026/01/13/1-5-percent/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://chombo.club/other/2026/01/13/1-5-percent/"/>
+</url>
+<url>
+<loc>https://chombo.club/en/blog/2026/04/15/Mahjong-parlors-in-japan-a-blog-post/</loc>
+<lastmod>2026-04-15T12:00:00+02:00</lastmod>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://chombo.club/en/blog/2026/04/15/Mahjong-parlors-in-japan-a-blog-post/"/>
+<xhtml:link rel="alternate" hreflang="pl-PL" href="https://chombo.club/blog/2026/04/15/Mahjong-parlors-in-japan-a-blog-post/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://chombo.club/blog/2026/04/15/Mahjong-parlors-in-japan-a-blog-post/"/>
+</url>
+<url>
+<loc>https://chombo.club/en/tournaments/2026/06/25/krakow-riichi-open-2026/</loc>
+<lastmod>2026-06-25T12:00:00+02:00</lastmod>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://chombo.club/en/tournaments/2026/06/25/krakow-riichi-open-2026/"/>
+<xhtml:link rel="alternate" hreflang="pl-PL" href="https://chombo.club/tournaments/2026/06/25/krakow-riichi-open-2026/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://chombo.club/tournaments/2026/06/25/krakow-riichi-open-2026/"/>
+</url>
+<url>
+<loc>https://chombo.club/en/blog/2026/08/02/a-brief-history-of-japanese-mahjong/</loc>
+<lastmod>2026-08-02T12:00:00+02:00</lastmod>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://chombo.club/en/blog/2026/08/02/a-brief-history-of-japanese-mahjong/"/>
+<xhtml:link rel="alternate" hreflang="pl-PL" href="https://chombo.club/blog/2026/08/02/a-brief-history-of-japanese-mahjong/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://chombo.club/blog/2026/08/02/a-brief-history-of-japanese-mahjong/"/>
+</url>
+<url>
+<loc>https://chombo.club/en/tournaments/2026/10/29/hatsumi-taikai-2027/</loc>
+<lastmod>2026-10-29T20:00:00+01:00</lastmod>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://chombo.club/en/tournaments/2026/10/29/hatsumi-taikai-2027/"/>
+<xhtml:link rel="alternate" hreflang="pl-PL" href="https://chombo.club/tournaments/2026/10/29/hatsumi-taikai-2027/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://chombo.club/tournaments/2026/10/29/hatsumi-taikai-2027/"/>
+</url><url>
+<loc>https://chombo.club/en/about/</loc>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://chombo.club/en/about/"/>
+<xhtml:link rel="alternate" hreflang="pl-PL" href="https://chombo.club/about/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://chombo.club/about/"/>
+</url><url>
+<loc>https://chombo.club/en/calendar/</loc>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://chombo.club/en/calendar/"/>
+<xhtml:link rel="alternate" hreflang="pl-PL" href="https://chombo.club/calendar/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://chombo.club/calendar/"/>
+</url><url>
+<loc>https://chombo.club/en/contact/</loc>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://chombo.club/en/contact/"/>
+<xhtml:link rel="alternate" hreflang="pl-PL" href="https://chombo.club/contact/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://chombo.club/contact/"/>
+</url><url>
+<loc>https://chombo.club/en/help/</loc>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://chombo.club/en/help/"/>
+<xhtml:link rel="alternate" hreflang="pl-PL" href="https://chombo.club/help/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://chombo.club/help/"/>
+</url>
+<url>
+<loc>https://chombo.club/en/categories/blog/</loc>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://chombo.club/en/categories/blog/"/>
+<xhtml:link rel="alternate" hreflang="pl-PL" href="https://chombo.club/categories/blog/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://chombo.club/categories/blog/"/>
+</url>
+<url>
+<loc>https://chombo.club/en/categories/other/</loc>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://chombo.club/en/categories/other/"/>
+<xhtml:link rel="alternate" hreflang="pl-PL" href="https://chombo.club/categories/other/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://chombo.club/categories/other/"/>
+</url>
+<url>
+<loc>https://chombo.club/en/categories/tournaments/</loc>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://chombo.club/en/categories/tournaments/"/>
+<xhtml:link rel="alternate" hreflang="pl-PL" href="https://chombo.club/categories/tournaments/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://chombo.club/categories/tournaments/"/>
+</url>
+<url>
+<loc>https://chombo.club/en/page/2/</loc>
+</url>
+<url>
+<loc>https://chombo.club/en/page/3/</loc>
+</url>
+<url>
+<loc>https://chombo.club/</loc>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://chombo.club/en/"/>
+<xhtml:link rel="alternate" hreflang="pl-PL" href="https://chombo.club/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://chombo.club/"/>
+</url>
 <url>
 <loc>https://chombo.club/other/2019/12/24/merry-christmas/</loc>
 <lastmod>2019-12-24T12:00:00+01:00</lastmod>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://chombo.club/en/other/2019/12/24/merry-christmas/"/>
+<xhtml:link rel="alternate" hreflang="pl-PL" href="https://chombo.club/other/2019/12/24/merry-christmas/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://chombo.club/other/2019/12/24/merry-christmas/"/>
 </url>
 <url>
 <loc>https://chombo.club/other/2020/01/20/new-referee-michal-herda/</loc>
 <lastmod>2020-01-20T23:15:05+01:00</lastmod>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://chombo.club/en/other/2020/01/20/new-referee-michal-herda/"/>
+<xhtml:link rel="alternate" hreflang="pl-PL" href="https://chombo.club/other/2020/01/20/new-referee-michal-herda/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://chombo.club/other/2020/01/20/new-referee-michal-herda/"/>
 </url>
 <url>
 <loc>https://chombo.club/other/2020/02/23/mahjong-retro-taikai/</loc>
 <lastmod>2020-02-23T20:17:42+01:00</lastmod>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://chombo.club/en/other/2020/02/23/mahjong-retro-taikai/"/>
+<xhtml:link rel="alternate" hreflang="pl-PL" href="https://chombo.club/other/2020/02/23/mahjong-retro-taikai/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://chombo.club/other/2020/02/23/mahjong-retro-taikai/"/>
 </url>
 <url>
 <loc>https://chombo.club/other/2020/09/05/mahjong-basics-01/</loc>
 <lastmod>2020-09-05T02:05:42+02:00</lastmod>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://chombo.club/en/other/2020/09/05/mahjong-basics-01/"/>
+<xhtml:link rel="alternate" hreflang="pl-PL" href="https://chombo.club/other/2020/09/05/mahjong-basics-01/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://chombo.club/other/2020/09/05/mahjong-basics-01/"/>
 </url>
 <url>
 <loc>https://chombo.club/other/2020/10/03/mahjong-basics-02/</loc>
 <lastmod>2020-10-03T14:30:42+02:00</lastmod>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://chombo.club/en/other/2020/10/03/mahjong-basics-02/"/>
+<xhtml:link rel="alternate" hreflang="pl-PL" href="https://chombo.club/other/2020/10/03/mahjong-basics-02/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://chombo.club/other/2020/10/03/mahjong-basics-02/"/>
 </url>
 <url>
 <loc>https://chombo.club/other/2020/11/05/mahjong-basics-03/</loc>
 <lastmod>2020-11-05T19:15:00+01:00</lastmod>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://chombo.club/en/other/2020/11/05/mahjong-basics-03/"/>
+<xhtml:link rel="alternate" hreflang="pl-PL" href="https://chombo.club/other/2020/11/05/mahjong-basics-03/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://chombo.club/other/2020/11/05/mahjong-basics-03/"/>
 </url>
 <url>
 <loc>https://chombo.club/other/2020/11/29/mahjong-basics-04/</loc>
 <lastmod>2020-11-29T21:30:00+01:00</lastmod>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://chombo.club/en/other/2020/11/29/mahjong-basics-04/"/>
+<xhtml:link rel="alternate" hreflang="pl-PL" href="https://chombo.club/other/2020/11/29/mahjong-basics-04/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://chombo.club/other/2020/11/29/mahjong-basics-04/"/>
 </url>
 <url>
 <loc>https://chombo.club/other/2021/06/15/review-e-go-white-tiles/</loc>
 <lastmod>2024-03-09T11:54:21+01:00</lastmod>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://chombo.club/en/other/2021/06/15/review-e-go-white-tiles/"/>
+<xhtml:link rel="alternate" hreflang="pl-PL" href="https://chombo.club/other/2021/06/15/review-e-go-white-tiles/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://chombo.club/other/2021/06/15/review-e-go-white-tiles/"/>
 </url>
 <url>
 <loc>https://chombo.club/other/2021/08/09/kcc-association/</loc>
 <lastmod>2021-08-09T23:00:00+02:00</lastmod>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://chombo.club/en/other/2021/08/09/kcc-association/"/>
+<xhtml:link rel="alternate" hreflang="pl-PL" href="https://chombo.club/other/2021/08/09/kcc-association/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://chombo.club/other/2021/08/09/kcc-association/"/>
 </url>
 <url>
 <loc>https://chombo.club/tournaments/2021/09/29/krakow-riichi-open/</loc>
 <lastmod>2021-09-29T18:00:00+02:00</lastmod>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://chombo.club/en/tournaments/2021/09/29/krakow-riichi-open/"/>
+<xhtml:link rel="alternate" hreflang="pl-PL" href="https://chombo.club/tournaments/2021/09/29/krakow-riichi-open/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://chombo.club/tournaments/2021/09/29/krakow-riichi-open/"/>
 </url>
 <url>
 <loc>https://chombo.club/tournaments/2022/02/15/instant-ramen-taikai/</loc>
 <lastmod>2022-02-15T14:00:00+01:00</lastmod>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://chombo.club/en/tournaments/2022/02/15/instant-ramen-taikai/"/>
+<xhtml:link rel="alternate" hreflang="pl-PL" href="https://chombo.club/tournaments/2022/02/15/instant-ramen-taikai/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://chombo.club/tournaments/2022/02/15/instant-ramen-taikai/"/>
 </url>
 <url>
 <loc>https://chombo.club/tournaments/2022/06/27/cracow-saki-cards-taikai/</loc>
 <lastmod>2022-06-27T21:00:00+02:00</lastmod>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://chombo.club/en/tournaments/2022/06/27/cracow-saki-cards-taikai/"/>
+<xhtml:link rel="alternate" hreflang="pl-PL" href="https://chombo.club/tournaments/2022/06/27/cracow-saki-cards-taikai/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://chombo.club/tournaments/2022/06/27/cracow-saki-cards-taikai/"/>
 </url>
 <url>
 <loc>https://chombo.club/tournaments/2022/07/09/krakow-mers-open/</loc>
 <lastmod>2022-10-08T21:37:00+02:00</lastmod>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://chombo.club/en/tournaments/2022/07/09/krakow-mers-open/"/>
+<xhtml:link rel="alternate" hreflang="pl-PL" href="https://chombo.club/tournaments/2022/07/09/krakow-mers-open/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://chombo.club/tournaments/2022/07/09/krakow-mers-open/"/>
 </url>
 <url>
 <loc>https://chombo.club/other/2023/05/20/new-referee-mateusz-mackowski/</loc>
 <lastmod>2023-05-20T17:00:00+02:00</lastmod>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://chombo.club/en/other/2023/05/20/new-referee-mateusz-mackowski/"/>
+<xhtml:link rel="alternate" hreflang="pl-PL" href="https://chombo.club/other/2023/05/20/new-referee-mateusz-mackowski/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://chombo.club/other/2023/05/20/new-referee-mateusz-mackowski/"/>
 </url>
 <url>
 <loc>https://chombo.club/tournaments/2023/10/06/hatsumi-taikai/</loc>
 <lastmod>2024-02-17T15:37:13+01:00</lastmod>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://chombo.club/en/tournaments/2023/10/06/hatsumi-taikai/"/>
+<xhtml:link rel="alternate" hreflang="pl-PL" href="https://chombo.club/tournaments/2023/10/06/hatsumi-taikai/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://chombo.club/tournaments/2023/10/06/hatsumi-taikai/"/>
 </url>
 <url>
 <loc>https://chombo.club/other/2023/11/15/new-referee-szymon-nowicz/</loc>
 <lastmod>2023-11-15T19:00:00+01:00</lastmod>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://chombo.club/en/other/2023/11/15/new-referee-szymon-nowicz/"/>
+<xhtml:link rel="alternate" hreflang="pl-PL" href="https://chombo.club/other/2023/11/15/new-referee-szymon-nowicz/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://chombo.club/other/2023/11/15/new-referee-szymon-nowicz/"/>
 </url>
 <url>
 <loc>https://chombo.club/other/2024/07/27/headquarters/</loc>
 <lastmod>2026-09-07T18:50:00+02:00</lastmod>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://chombo.club/en/other/2024/07/27/headquarters/"/>
+<xhtml:link rel="alternate" hreflang="pl-PL" href="https://chombo.club/other/2024/07/27/headquarters/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://chombo.club/other/2024/07/27/headquarters/"/>
 </url>
 <url>
 <loc>https://chombo.club/other/2024/12/13/how-to-buy-mahjong-set/</loc>
@@ -75,50 +350,89 @@
 <url>
 <loc>https://chombo.club/tournaments/2025/05/17/cracow-saki-cards-taikai-2025/</loc>
 <lastmod>2025-05-17T16:00:00+02:00</lastmod>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://chombo.club/en/tournaments/2025/05/17/cracow-saki-cards-taikai-2025/"/>
+<xhtml:link rel="alternate" hreflang="pl-PL" href="https://chombo.club/tournaments/2025/05/17/cracow-saki-cards-taikai-2025/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://chombo.club/tournaments/2025/05/17/cracow-saki-cards-taikai-2025/"/>
 </url>
 <url>
 <loc>https://chombo.club/tournaments/2025/12/15/hatsumi-taikai-2026/</loc>
 <lastmod>2026-01-17T11:00:00+01:00</lastmod>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://chombo.club/en/tournaments/2025/12/15/hatsumi-taikai-2026/"/>
+<xhtml:link rel="alternate" hreflang="pl-PL" href="https://chombo.club/tournaments/2025/12/15/hatsumi-taikai-2026/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://chombo.club/tournaments/2025/12/15/hatsumi-taikai-2026/"/>
 </url>
 <url>
 <loc>https://chombo.club/other/2026/01/13/1-5-percent/</loc>
 <lastmod>2026-01-13T21:45:00+01:00</lastmod>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://chombo.club/en/other/2026/01/13/1-5-percent/"/>
+<xhtml:link rel="alternate" hreflang="pl-PL" href="https://chombo.club/other/2026/01/13/1-5-percent/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://chombo.club/other/2026/01/13/1-5-percent/"/>
 </url>
 <url>
 <loc>https://chombo.club/blog/2026/04/15/Mahjong-parlors-in-japan-a-blog-post/</loc>
 <lastmod>2026-04-15T12:00:00+02:00</lastmod>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://chombo.club/en/blog/2026/04/15/Mahjong-parlors-in-japan-a-blog-post/"/>
+<xhtml:link rel="alternate" hreflang="pl-PL" href="https://chombo.club/blog/2026/04/15/Mahjong-parlors-in-japan-a-blog-post/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://chombo.club/blog/2026/04/15/Mahjong-parlors-in-japan-a-blog-post/"/>
 </url>
 <url>
 <loc>https://chombo.club/tournaments/2026/06/25/krakow-riichi-open-2026/</loc>
 <lastmod>2026-06-25T12:00:00+02:00</lastmod>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://chombo.club/en/tournaments/2026/06/25/krakow-riichi-open-2026/"/>
+<xhtml:link rel="alternate" hreflang="pl-PL" href="https://chombo.club/tournaments/2026/06/25/krakow-riichi-open-2026/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://chombo.club/tournaments/2026/06/25/krakow-riichi-open-2026/"/>
 </url>
 <url>
 <loc>https://chombo.club/blog/2026/08/02/a-brief-history-of-japanese-mahjong/</loc>
 <lastmod>2026-08-02T12:00:00+02:00</lastmod>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://chombo.club/en/blog/2026/08/02/a-brief-history-of-japanese-mahjong/"/>
+<xhtml:link rel="alternate" hreflang="pl-PL" href="https://chombo.club/blog/2026/08/02/a-brief-history-of-japanese-mahjong/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://chombo.club/blog/2026/08/02/a-brief-history-of-japanese-mahjong/"/>
 </url>
 <url>
 <loc>https://chombo.club/tournaments/2026/10/29/hatsumi-taikai-2027/</loc>
 <lastmod>2026-10-29T20:00:00+01:00</lastmod>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://chombo.club/en/tournaments/2026/10/29/hatsumi-taikai-2027/"/>
+<xhtml:link rel="alternate" hreflang="pl-PL" href="https://chombo.club/tournaments/2026/10/29/hatsumi-taikai-2027/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://chombo.club/tournaments/2026/10/29/hatsumi-taikai-2027/"/>
 </url><url>
 <loc>https://chombo.club/about/</loc>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://chombo.club/en/about/"/>
+<xhtml:link rel="alternate" hreflang="pl-PL" href="https://chombo.club/about/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://chombo.club/about/"/>
 </url><url>
 <loc>https://chombo.club/calendar/</loc>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://chombo.club/en/calendar/"/>
+<xhtml:link rel="alternate" hreflang="pl-PL" href="https://chombo.club/calendar/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://chombo.club/calendar/"/>
 </url><url>
 <loc>https://chombo.club/contact/</loc>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://chombo.club/en/contact/"/>
+<xhtml:link rel="alternate" hreflang="pl-PL" href="https://chombo.club/contact/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://chombo.club/contact/"/>
 </url><url>
 <loc>https://chombo.club/help/</loc>
-</url>
-<url>
-<loc>https://chombo.club/</loc>
-</url>
-<url>
-<loc>https://chombo.club/categories/other/</loc>
-</url>
-<url>
-<loc>https://chombo.club/categories/tournaments/</loc>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://chombo.club/en/help/"/>
+<xhtml:link rel="alternate" hreflang="pl-PL" href="https://chombo.club/help/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://chombo.club/help/"/>
 </url>
 <url>
 <loc>https://chombo.club/categories/blog/</loc>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://chombo.club/en/categories/blog/"/>
+<xhtml:link rel="alternate" hreflang="pl-PL" href="https://chombo.club/categories/blog/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://chombo.club/categories/blog/"/>
+</url>
+<url>
+<loc>https://chombo.club/categories/other/</loc>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://chombo.club/en/categories/other/"/>
+<xhtml:link rel="alternate" hreflang="pl-PL" href="https://chombo.club/categories/other/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://chombo.club/categories/other/"/>
+</url>
+<url>
+<loc>https://chombo.club/categories/tournaments/</loc>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://chombo.club/en/categories/tournaments/"/>
+<xhtml:link rel="alternate" hreflang="pl-PL" href="https://chombo.club/categories/tournaments/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://chombo.club/categories/tournaments/"/>
 </url>
 <url>
 <loc>https://chombo.club/page/2/</loc>
