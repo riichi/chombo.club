@@ -16,7 +16,7 @@ Można nas znaleźć na poniższych sieciach społecznościowych:
 
 ## Stowarzyszenie {#stowarzyszenie}
 
-[Pobierz statut w formacie PDF](https://github.com/riichi/statute-pl/releases/download/release-2026-05-12/statut.pdf)
+[Pobierz statut w formacie PDF](https://github.com/riichi/statute-pl/releases/latest/download/statut.pdf)
 
 ### Jak dołączyć? {#jak-dołączyć}
 
@@ -113,3 +113,9 @@ Każda kwota jest mile widziana!
 ![Ulotka - rewers](/assets/images/leaflet-pl-2.png)
 
 [Pobierz ulotkę w formacie PDF](/assets/download/leaflet-pl.pdf)
+
+## Księga znaku {#księga-znaku}
+
+[Pobierz księgę znaku w formacie PDF](https://github.com/riichi/brand-book/releases/latest/download/ksiega.pdf)
+
+[Pobierz księgę znaku wraz z plikami graficznymi (ZIP)](https://github.com/riichi/brand-book/releases/latest/download/ksiega-znaku.zip)
