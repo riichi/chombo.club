@@ -35,7 +35,7 @@ Zapraszamy Was na czwarty turniej MERS w Krakowie!
       ```
       <imię i nazwisko> - wpisowe Hatsumi Taikai 2027
       ```#}
-* Limit osób: 84
+* Limit osób: 92
 * Obserwator EMA: *do ogłoszenia*
 * Sędziowie: *do ogłoszenia*
 * Gracze rezerwowi: *do ogłoszenia*
@@ -157,7 +157,7 @@ Szczegółowe instrukcje dojazdu można uzyskać korzystając z
 
 ### Lista oczekujących {#lista-oczekujących}
 
-Po osiągnięciu limitu 84 osób kolejne zgłoszenia trafiają na listę oczekujących. Jeśli któryś
+Po osiągnięciu limitu 92 osób kolejne zgłoszenia trafiają na listę oczekujących. Jeśli któryś
 z zarejestrowanych graczy zrezygnuje, zwolnione miejsce otrzyma pierwsza osoba z listy oczekujących
 (według kolejności zgłoszeń) &mdash; poinformujemy ją o tym bezpośrednio.
 
