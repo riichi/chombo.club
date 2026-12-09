@@ -36,7 +36,7 @@ We invite you to the fourth MERS tournament in Kraków!
       ```
       <name and surname> - Hatsumi Taikai 2027 registration fee
       ```#}
-* Participant limit: 84
+* Participant limit: 92
 * EMA Observer: *TBA*
 * Referees: *TBA*
 * Substitute players: *TBA*
@@ -152,7 +152,7 @@ Detailed directions can be found using
 
 ### Waiting list {#waiting-list}
 
-Once the limit of 84 players is reached, further applications go to the waiting list. If a registered
+Once the limit of 92 players is reached, further applications go to the waiting list. If a registered
 player withdraws, the place will be offered to the first person on the waiting list (in order of
 application) &mdash; we will contact them directly.
 
